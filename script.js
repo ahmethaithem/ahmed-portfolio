@@ -55,17 +55,14 @@ const projectData = {
     ],
     gallery:true
   },
-  campaign: {
-    type:'FULL-STACK SAAS / INTERNSHIP PROJECT',
-    title:'CampaignPilot AI',
-    lead:'An AI-powered campaign management platform developed during a Web Development internship at Eight Minds Teknoloji ve Medya Ltd.',
+  tappy: {
+    type:'SAAS / WEB DEVELOPMENT',
+    title:'Tappy',
+    lead:'A digital loyalty platform that helps businesses increase customer retention through digital loyalty cards, stamps, points, and rewards.',
     sections:[
-      {title:'Problem & solution',body:'Campaign ideas become scattered across disconnected documents and tools. CampaignPilot combines brand profiles, guided campaign setup, reusable templates, generated content, campaign history and analytics into one workspace.'},
-      {title:'Key features',items:['AI-generated captions, hashtags, CTAs, marketing angles, ideas and visual suggestions','Multi-step setup for target audiences, interests, objectives and content platforms','Campaign history, templates, preferences, authentication, analytics and responsive light/dark UI']},
-      {title:'Technical architecture',body:'Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Prisma ORM, Auth.js / NextAuth, Zod, React Hook Form, Recharts, AI API integration, Git/GitHub and Vercel.'},
-      {title:'What I learned',body:'Full-stack SaaS planning, typed form validation, database modeling, AI workflows, authentication, analytics, responsive interfaces and deployment.'}
+      {title:'Technologies',items:['Next.js','Prisma','Google Wallet API']}
     ],
-    links:[['View live demo','https://ai-powered-social-media-campaign-as.vercel.app/'],['GitHub repository','https://github.com/ahmethaithem/AI-Powered-Social-Media-Campaign-Assistant']]
+    links:[['Live Demo','https://ahmethaithem.github.io/Tappy-Demo/']]
   },
   privacy: {
     type:'ANDROID / PRIVACY ENGINEERING',
