@@ -155,12 +155,19 @@ function openProject(key){
   if (key === 'pet') history.replaceState(null, '', '#pet-rescue');
 }
 $$('[data-open]').forEach(button=>button.addEventListener('click',()=>openProject(button.dataset.open)));
-$('#dialog-close').addEventListener('click',()=>projectDialog.close());
-projectDialog.addEventListener('click',(e)=>{if(e.target===projectDialog)projectDialog.close();});
+function clearProjectHash() {
+  if (location.hash === '#pet-rescue') history.replaceState(null, '', '#work');
+}
+function closeProject() {
+  clearProjectHash();
+  projectDialog.close();
+}
+$('#dialog-close').addEventListener('click', closeProject);
+projectDialog.addEventListener('cancel', clearProjectHash);
+projectDialog.addEventListener('click',(e)=>{if(e.target===projectDialog)closeProject();});
 projectDialog.addEventListener('close', () => {
   if (projectDialog.open) return;
   $('#dialog-content video')?.pause();
-  if (location.hash === '#pet-rescue') history.replaceState(null, '', '#work');
   previousFocus?.focus();
 });
 function openPetFromHash() {
