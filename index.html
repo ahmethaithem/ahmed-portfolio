@@ -13,8 +13,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-  <script defer src="script.js"></script>
+  <link rel="stylesheet" href="styles.css?v=pet-beta-1" />
+  <script defer src="script.js?v=pet-beta-1"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -66,21 +66,21 @@
       <div class="work-head" data-reveal><div><p class="overline">A CURATED LOOK AT MY WORK</p><h2 id="work-heading">Selected <span class="gradient-text">projects.</span></h2></div><p>From prototypes to deployed experiences — an honest look at what I've built and what I'm still developing.</p></div>
       <div class="filters" role="group" aria-label="Filter projects"><button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All projects <span>08</span></button><button type="button" class="filter" data-filter="game" aria-pressed="false">Games</button><button type="button" class="filter" data-filter="web" aria-pressed="false">Web</button><button type="button" class="filter" data-filter="mobile" aria-pressed="false">Mobile</button></div>
       <div class="featured-grid" id="project-grid">
+        <article class="project-card project-large pet-featured" data-category="game" data-reveal>
+          <div class="project-visual pet-cover"><img src="assets/pet-rescue/cover.webp" alt="Pet Rescue: Homebound promotional cover with fox and colorful puzzle tiles" width="1672" height="941" loading="lazy" /><span class="project-number">01 / 08</span><span class="card-state live">Playable Beta</span></div>
+          <div class="project-info"><div class="project-meta"><span>UNITY · 3D MOBILE PUZZLE GAME</span><span>2026</span></div><h3>Pet Rescue: Homebound <span class="arrow">↗</span></h3><p>A physics-driven mobile puzzle game combining Match-3 mechanics, dynamic rock avalanches, animated character rescue sequences, and persistent player progression across two interactive worlds.</p><div class="tag-list"><span>Unity 6.3 LTS</span><span>C#</span><span>URP</span><span>Game Physics</span><span>Android</span><span>Automated Testing</span></div><div class="project-links"><button type="button" class="inline-button" data-open="pet">View Project</button><a href="https://github.com/ahmethaithem/ahmed-portfolio/releases/download/pet-rescue-v0.1-beta/PetRescue_Beta_v0.1.apk">Download APK</a></div></div>
+        </article>
         <article class="project-card game-card project-large" data-category="game" data-reveal>
-          <div class="project-visual"><img src="assets/skate-run/cover.png" alt="Skate Run game cover — blue hoodie skateboarder in futuristic city" loading="lazy" /><div class="visual-shade"></div><span class="project-number">01 / 08</span><span class="card-state">IN DEVELOPMENT</span></div>
+          <div class="project-visual"><img src="assets/skate-run/cover.png" alt="Skate Run game cover — blue hoodie skateboarder in futuristic city" loading="lazy" /><div class="visual-shade"></div><span class="project-number">02 / 08</span><span class="card-state">IN DEVELOPMENT</span></div>
           <div class="project-info"><div class="project-meta"><span>UNITY · 3D ENDLESS RUNNER</span><span>2026</span></div><h3>Skate Run <span class="arrow">↗</span></h3><p>A stylized urban skating runner exploring three-lane movement, traffic challenges, ramps, rewards, and police-chase systems.</p><div class="tag-list"><span>Unity 6</span><span>C#</span><span>URP</span><span>Mobile target</span></div><button type="button" class="inline-button" data-open="skate">Explore case study <span>↗</span></button></div>
         </article>
         <article class="project-card project-large" data-category="web" data-reveal>
-          <div class="project-visual contain-visual"><img src="assets/tappy-demo.webp" alt="Tappy digital loyalty platform website" loading="lazy" /><span class="project-number">02 / 08</span><span class="card-state live">LIVE DEMO</span></div>
+          <div class="project-visual contain-visual"><img src="assets/tappy-demo.webp" alt="Tappy digital loyalty platform website" loading="lazy" /><span class="project-number">03 / 08</span><span class="card-state live">LIVE DEMO</span></div>
           <div class="project-info"><div class="project-meta"><span>SAAS / WEB DEVELOPMENT</span><span>WEB</span></div><h3>Tappy <span class="arrow">↗</span></h3><p>A digital loyalty platform that helps businesses increase customer retention through digital loyalty cards, stamps, points, and rewards.</p><div class="tag-list"><span>Next.js</span><span>Prisma</span><span>Google Wallet API</span></div><div class="project-links"><button type="button" class="inline-button" data-open="tappy">View details <span>↗</span></button><a href="https://ahmethaithem.github.io/Tappy-Demo/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div></div>
         </article>
         <article class="project-card project-large" data-category="mobile" data-reveal>
-          <div class="project-visual contain-visual privacy-visual"><img src="assets/privacyguard-dashboard.png" alt="PrivacyGuard Android privacy risk analyzer screens" loading="lazy" /><span class="project-number">03 / 08</span></div>
+          <div class="project-visual contain-visual privacy-visual"><img src="assets/privacyguard-dashboard.png" alt="PrivacyGuard Android privacy risk analyzer screens" loading="lazy" /><span class="project-number">04 / 08</span></div>
           <div class="project-info"><div class="project-meta"><span>ANDROID · PRIVACY TOOLING</span><span>MOBILE</span></div><h3>PrivacyGuard <span class="arrow">↗</span></h3><p>Native Android app for scanning installed applications, analyzing sensitive permissions, and visualizing privacy risk.</p><div class="tag-list"><span>Kotlin</span><span>Jetpack Compose</span><span>Room</span><span>MVVM</span></div><button type="button" class="inline-button" data-open="privacy">View details <span>↗</span></button></div>
-        </article>
-        <article class="project-card project-large" data-category="game" data-reveal>
-          <div class="project-visual pet-visual"><div class="pet-grid" aria-hidden="true"><span>◆</span><span>●</span><span>◆</span><span>✦</span><span>●</span><span>◆</span><span>✦</span><span>●</span><span>✦</span><span>◆</span><span>●</span><span>✦</span><span>◆</span><span>●</span><span>●</span><span>◆</span><span>✦</span><span>●</span><span>◆</span><span>✦</span><span>●</span><span>✦</span><span>●</span><span>◆</span><span>✦</span></div><div class="pet-title"><span class="pet-icon">🐶</span><strong>Pet Rescue</strong><span>HOMEBOUND</span></div><span class="project-number">04 / 08</span><span class="card-state">DEVELOPMENT PREVIEW</span></div>
-          <div class="project-info"><div class="project-meta"><span>UNITY · MATCH-3 PUZZLE</span><span>2026</span></div><h3>Pet Rescue: Homebound <span class="arrow">↗</span></h3><p>A work-in-progress rescue puzzler combining a 7×7 match-3 board with goals and planned physics-driven level interactions.</p><div class="tag-list"><span>Unity 6.3 LTS</span><span>C#</span><span>URP</span><span>Automated tests</span></div><button type="button" class="inline-button" data-open="pet">Development notes <span>↗</span></button></div>
         </article>
       </div>
       <div class="more-projects" data-reveal><div class="more-title"><h3>More things I've built</h3><p>Additional projects from the original portfolio.</p></div><div class="small-project-grid">

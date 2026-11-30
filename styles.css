@@ -4,3 +4,83 @@
 @media(max-width:520px){.hero-visual{height:393px}.portrait-stage{height:380px}.portrait{height:92%}.hero-floating{padding:8px 9px;gap:6px;max-width:168px}.hero-floating b{font-size:9px}.hero-floating small{font-size:8px}.float-icon{width:27px;height:27px;font-size:16px}.float-a{left:-7px;top:25%}.float-b{right:-8px;bottom:10%}.hero h1{font-size:clamp(42px,11.5vw,57px);letter-spacing:-3px}.eyebrow{font-size:9px;letter-spacing:.6px}.hero-actions{gap:9px}.btn{padding:12px 15px;font-size:11px;gap:8px}.hero-micro{gap:11px}.micro-item{font-size:10px}.section-index{letter-spacing:1px}.section-end{letter-spacing:1px}.project-visual{height:280px}.small-project-grid{grid-template-columns:1fr}.small-project{min-height:260px}.dialog-shell{padding:17px}.dialog-gallery{grid-template-columns:repeat(2,1fr)}.gallery-thumb img{height:185px}.footer-inner{gap:14px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}#stars{display:none}[data-reveal]{opacity:1;transform:none}}
 /* Contain decorative orbits on narrow viewports without horizontal scrolling. */
 @media (max-width:760px){.hero-visual{overflow:hidden}.float-a{left:2%}.float-b{right:2%}}
+
+/* Pet Rescue beta media uses the existing project card and dialog layout. */
+.pet-cover {
+  background: #111e52 url("assets/pet-rescue/cover.webp") center / cover no-repeat;
+  isolation: isolate;
+}
+.pet-cover::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #0710248c;
+  backdrop-filter: blur(16px);
+  z-index: -1;
+}
+.pet-cover img { object-fit: contain; }
+.pet-featured:hover .pet-cover img { transform: none; }
+.pet-featured .project-meta { gap: 12px; }
+.pet-featured .project-meta span:first-child { overflow-wrap: anywhere; }
+.pet-detail-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  margin-top: 22px;
+}
+.pet-download {
+  padding: 20px;
+  margin: 24px 0;
+  border: 1px solid var(--line);
+  background: #132238;
+  border-radius: 14px;
+}
+.pet-download p { font-size: 14px; line-height: 1.7; color: #afc1d6; margin: 14px 0 0; }
+.pet-download .btn { white-space: normal; text-align: center; }
+.pet-video {
+  display: block;
+  width: min(100%, 320px);
+  height: auto;
+  max-height: 72vh;
+  margin: 0 auto;
+  aspect-ratio: 392 / 850;
+  object-fit: contain;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: #030710;
+}
+.pet-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.pet-gallery .gallery-thumb { display: flex; flex-direction: column; }
+.pet-gallery .gallery-thumb img {
+  height: auto;
+  aspect-ratio: 9 / 16;
+  object-fit: contain;
+  background: #070e1a;
+}
+.pet-gallery .gallery-thumb span {
+  position: static;
+  flex: 1;
+  font-size: 12px;
+  line-height: 1.5;
+  padding: 10px;
+}
+.pet-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pet-stats > div { display: flex; flex-direction: column-reverse; padding: 16px; border: 1px solid var(--line); border-radius: 12px; }
+.pet-stats dt { color: #afc1d6; font-size: 14px; margin-top: 8px; }
+.pet-stats dd { margin: 0; font-size: clamp(20px, 3vw, 30px); font-weight: 800; color: var(--cyan); }
+.image-dialog img { max-height: calc(95dvh - 140px); }
+.image-controls { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+.image-controls button { border: 1px solid var(--line); border-radius: 8px; background: #1c2b42; color: #fff; padding: 10px 14px; min-height: 44px; }
+.image-controls button[hidden] { display: none; }
+.image-dialog:fullscreen { width: 100vw; height: 100dvh; max-width: none; max-height: none; border-radius: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.image-dialog:fullscreen .image-close { top: 12px; right: 12px; }
+@media (max-width: 520px) {
+  .pet-gallery, .pet-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pet-stats > div { padding: 12px; }
+  .pet-download { padding: 16px; }
+}
+.pet-detail-cover { width: min(100%, 620px); margin-inline: auto; }
+@media (min-width: 761px) and (max-width: 1100px) {
+  .hero-visual { overflow: clip; }
+}
